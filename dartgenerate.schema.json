@@ -10,7 +10,7 @@
         },
         "formatter_version": {
             "type": "string",
-            "description": "Dart formatter version to use (e.g., '3.7.0'). Optional."
+            "description": "Dart formatter version to use (e.g., '3.13.0'). Optional."
         },
         "generators": {
             "type": "array",

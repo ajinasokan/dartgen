@@ -4,12 +4,12 @@ version: 2.4.0
 homepage: https://github.com/ajinasokan/dartgen
 
 environment:
-  sdk: ">=3.0.0 <4.0.0"
+  sdk: ^3.13.0
 
 dependencies:
-  analyzer: ^8.1.1
+  analyzer: ^14.7.0
   watcher: ^1.1.0
-  dart_style: ^3.0.1
+  dart_style: ^3.1.14
   strings: ^4.0.1
   slugify: ^2.0.0
   glob: ^2.1.1
@@ -17,7 +17,7 @@ dependencies:
   pub_semver: ^2.2.0
 
 dev_dependencies:
-  lints: ^5.1.1
+  lints: ^6.1.0
   test: ^1.24.2
 
 executables:

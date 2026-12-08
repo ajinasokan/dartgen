@@ -49,15 +49,16 @@ class ModelGenerator extends Generator {
       if (meta != 'model') continue;
 
       var metaArgs = getTagArgs(classElement);
-      var className = classElement.name.lexeme;
+      var className = classElement.namePart.typeName.lexeme;
 
       // Extract generic type parameters from class declaration (e.g., T from class Foo<T>)
-      final typeParams = classElement.typeParameters?.typeParameters
+      final typeParams =
+          classElement.namePart.typeParameters?.typeParameters
               .map((tp) => tp.name.lexeme)
               .toSet() ??
           <String>{};
 
-      List<ClassMember> fields = classElement.members;
+      List<ClassMember> fields = classElement.body.members;
 
       final processes = <_FieldProcessor>[
         ConstructFields(className: className),

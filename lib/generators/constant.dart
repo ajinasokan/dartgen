@@ -57,7 +57,7 @@ class EnumGenerator extends Generator {
         'parse'
       ];
       var fieldsToDelete = <String>['value', 'keys', 'values', 'items'];
-      classItem.members.forEach((field) {
+      classItem.body.members.forEach((field) {
         if (field is ConstructorDeclaration) {
           replacer.space(field.offset, field.length);
         } else if (field is FieldDeclaration &&

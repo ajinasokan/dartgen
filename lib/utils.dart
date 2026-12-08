@@ -95,7 +95,7 @@ List<FunctionDeclaration> getMethods(CompilationUnit code) {
 }
 
 String getClassName(ClassDeclaration classdec) {
-  return classdec.name.lexeme;
+  return classdec.namePart.typeName.lexeme;
 }
 
 bool isStatic(MethodDeclaration field) {
