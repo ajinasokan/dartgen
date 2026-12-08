@@ -1,3 +1,14 @@
+## 2.5.0
+
+- Upgraded to `analyzer` 14 and `dart_style` 3.1.14. `formatter_version` now supports the latest Dart style (e.g. `3.13.0`), so generated code matches `dart format`.
+- Requires Dart 3.13 or later.
+
+## 2.4.0
+
+- Index file generation skips `part of` files. Thanks @devaryakjha.
+- Support non-string primitive map keys for model generation. Thanks @devaryakjha.
+- File system event debouncing using modified timestamps.
+
 ## 2.3.0
 
 - Made `formatter_version` configurable to use any version
